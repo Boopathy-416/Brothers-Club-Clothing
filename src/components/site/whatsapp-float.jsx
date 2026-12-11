@@ -1,38 +1,13 @@
-// import { MessageCircle } from 'lucide-react'
-// import { useStore } from '../../lib/store'
-// import { waLink } from '../../lib/wholesale'
+import { useState } from "react";
+import { X, ArrowUpRight, CircleCheck } from "lucide-react";
 
-// export function WhatsAppFloat() {
-//   const number = useStore((s) => s.settings.whatsappNumber)
-  
-//   return (
-//     <a
-//       href={waLink(number, 'Hello Brothers Club, I would like to know more about your wholesale collections.')}
-//       target="_blank"
-//       rel="noreferrer"
-//       className="fixed right-4 bottom-4 z-30 inline-flex h-12 items-center gap-2 rounded-full bg-[#1f7a4d] px-4 text-sm font-semibold text-white shadow-lg shadow-black/10 transition-transform hover:-translate-y-0.5 md:right-6 md:bottom-6"
-//       aria-label="Chat with our sales team on WhatsApp"
-//     >
-//       <MessageCircle className="size-5" aria-hidden />
-//       <span className="hidden sm:inline">WhatsApp</span>
-//     </a>
-//   )
-// }
-
-import { useState } from 'react'
-import {
-  X,
-  ArrowUpRight,
-  CircleCheck,
-} from 'lucide-react'
-
-import { useStore } from '../../lib/store'
-import { waLink } from '../../lib/wholesale'
+import { useStore } from "../../lib/store";
+import { waLink } from "../../lib/wholesale";
 
 const WHATSAPP_ICON_URL =
-  'https://res.cloudinary.com/dpm3bum4n/image/upload/v1792045660/WhatsApp.svg_awuy9n.webp'
+  "https://res.cloudinary.com/dpm3bum4n/image/upload/v1792045660/WhatsApp.svg_awuy9n.webp";
 
-function WhatsAppWordmark({ className = 'h-4 w-auto' }) {
+function WhatsAppWordmark({ className = "h-4 w-auto" }) {
   return (
     <svg
       viewBox="0 0 1487.13 346"
@@ -54,9 +29,8 @@ function WhatsAppWordmark({ className = 'h-4 w-auto' }) {
         fill="currentColor"
       />
     </svg>
-  )
+  );
 }
-
 export function WhatsAppFloat() {
   const number = useStore((s) => s.settings.whatsappNumber)
   const [open, setOpen] = useState(false)
@@ -67,18 +41,38 @@ export function WhatsAppFloat() {
   const href = waLink(number, message)
 
   return (
-    <div className="fixed right-4 bottom-5 z-[100] flex flex-col items-end gap-3 md:right-6 md:bottom-6">
-      {/* WhatsApp information panel */}
+    /*
+      IMPORTANT:
+      pointer-events-none on the outer fixed wrapper means
+      the invisible/empty wrapper area NEVER blocks the page.
+
+      Only the panel and trigger below receive clicks.
+    */
+    <div
+      className="
+        pointer-events-none
+        fixed right-4 bottom-5 z-[100]
+        md:right-6 md:bottom-6
+      "
+    >
+      {/* WhatsApp Panel */}
       <div
         className={`
-          w-[290px] origin-bottom-right overflow-hidden
-          rounded-2xl border border-border
-          bg-card text-card-foreground shadow-2xl shadow-black/80
+          absolute right-0 bottom-full mb-3
+          w-[290px]
+          origin-bottom-right
+          overflow-hidden
+          rounded-2xl
+          border border-border
+          bg-card
+          text-card-foreground
+          shadow-2xl shadow-black/80
           transition-all duration-300 ease-out
+
           ${
             open
-              ? 'translate-y-0 scale-100 opacity-100'
-              : 'pointer-events-none translate-y-3 scale-95 opacity-0'
+              ? 'pointer-events-auto visible translate-y-0 scale-100 opacity-100'
+              : 'pointer-events-none invisible translate-y-3 scale-95 opacity-0'
           }
         `}
         aria-hidden={!open}
@@ -98,8 +92,10 @@ export function WhatsAppFloat() {
               <p className="text-sm font-semibold tracking-wide text-cream">
                 BROTHERS CLUB
               </p>
+
               <div className="mt-1 flex items-center gap-1.5">
                 <span className="size-1.5 rounded-full bg-success" />
+
                 <span className="text-[10px] tracking-wide text-sage">
                   Wholesale Support
                 </span>
@@ -110,16 +106,33 @@ export function WhatsAppFloat() {
           <button
             type="button"
             onClick={() => setOpen(false)}
-            className="rounded-md p-1 text-cream/70 transition-colors hover:bg-cream/10 hover:text-cream"
+            disabled={!open}
+            className="
+              cursor-pointer rounded-md p-1
+              text-cream/70
+              transition-colors
+              hover:bg-cream/10 hover:text-cream
+              focus-visible:outline-none
+              focus-visible:ring-2
+              focus-visible:ring-cream/50
+            "
             aria-label="Close WhatsApp panel"
           >
             <X size={18} />
           </button>
         </div>
 
-        {/* Message */}
+        {/* Message area */}
         <div className="bg-background p-4">
-          <div className="max-w-[245px] rounded-xl rounded-tl-sm border border-border bg-card p-3 shadow-sm">
+          <div
+            className="
+              max-w-[245px]
+              rounded-xl rounded-tl-sm
+              border border-border
+              bg-card p-3
+              shadow-sm
+            "
+          >
             <p className="text-xs font-semibold text-card-foreground">
               Welcome to Brothers Club!
             </p>
@@ -140,6 +153,7 @@ export function WhatsAppFloat() {
                     size={13}
                     className="shrink-0 text-success"
                   />
+
                   <span className="text-[10px] text-foreground/80">
                     {item}
                   </span>
@@ -159,14 +173,29 @@ export function WhatsAppFloat() {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-full bg-success px-4 py-3 text-xs font-semibold text-white transition-colors hover:bg-success/90 hover:shadow-lg"
+            tabIndex={open ? 0 : -1}
+            className="
+              flex w-full
+              cursor-pointer
+              items-center justify-center gap-2
+              rounded-full
+              bg-success
+              px-4 py-3
+              text-xs font-semibold text-white
+              transition-all duration-200
+              hover:bg-success/90
+              hover:shadow-lg
+              active:scale-[0.98]
+            "
           >
             <img
               src={WHATSAPP_ICON_URL}
-              alt="WhatsApp"
+              alt=""
               className="size-5 shrink-0 object-contain"
             />
-            Start WhatsApp Enquiry
+
+            <span>Start WhatsApp Enquiry</span>
+
             <ArrowUpRight size={15} />
           </a>
 
@@ -176,15 +205,44 @@ export function WhatsAppFloat() {
         </div>
       </div>
 
-      {/* Click-only Floating WhatsApp SVG Trigger */}
+      {/* Floating WhatsApp trigger */}
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="group relative inline-flex cursor-pointer items-center rounded-full bg-transparent px-2 py-1.5 text-success drop-shadow-[0_2px_8px_rgba(0,0,0,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        aria-label={open ? 'Close WhatsApp support' : 'Open WhatsApp support'}
+        className="
+          pointer-events-auto
+          group relative
+          inline-flex
+          cursor-pointer
+          items-center
+          rounded-full
+          bg-transparent
+          px-2 py-1.5
+          text-success
+          drop-shadow-[0_2px_8px_rgba(0,0,0,0.18)]
+          transition-all duration-300
+
+          hover:-translate-y-0.5
+          hover:opacity-90
+
+          focus-visible:outline-none
+          focus-visible:ring-2
+          focus-visible:ring-ring
+        "
+        aria-label={
+          open
+            ? 'Close WhatsApp support'
+            : 'Open WhatsApp support'
+        }
         aria-expanded={open}
       >
-        <WhatsAppWordmark className="h-[30px] w-auto transition-transform duration-300 group-hover:scale-[1.03]" />
+        <WhatsAppWordmark
+          className="
+            h-[30px] w-auto
+            transition-transform duration-300
+            group-hover:scale-[1.03]
+          "
+        />
       </button>
     </div>
   )

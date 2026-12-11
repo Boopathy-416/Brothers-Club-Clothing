@@ -33,7 +33,7 @@ export const CATEGORIES = [
     shortName: "Shorts",
     description:
       "Cotton chino and cargo shorts with clean finishing for casual retail.",
-    image: "/images/cat-shorts.png",
+    image: "https://res.cloudinary.com/lnt5chca/image/upload/v1796980378/Minimalist_Khaki_Athletic_Shorts_Look-4.png",
   },
   {
     slug: "t-shirts",
