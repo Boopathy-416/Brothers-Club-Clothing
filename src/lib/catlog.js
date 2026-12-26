@@ -17,6 +17,22 @@ const C = {
   "ocean-blue": { name: "Ocean Blue", hex: "#456a9b" },
   "mustard-gold": { name: "Mustard Gold", hex: "#c6a05a" },
   "camel-brown": { name: "Camel Brown", hex: "#b79b6b" },
+  "dark-olive": { name: "Dark Olive", hex: "#303833" },
+  "dark-slate": { name: "Dark Slate", hex: "#293344" },
+  "petrol-blue": { name: "Petrol Blue", hex: "#285666" },
+  "coffee-brown": { name: "Coffee Brown", hex: "#704523" },
+  "sage-green": { name: "Sage Green", hex: "#adb1a3" },
+  "sky-blue": { name: "Sky Blue", hex: "#afd3ed" },
+    "forest-green": { name: "Forest Green", hex: "#3d5b51" },
+  "midnight-navy": { name: "Midnight Navy", hex: "#0d2038" },
+    "cream-beige": { name: "Cream Beige", hex: "#eddfb5" },
+  "deep-blue": { name: "Deep Blue", hex: "#063b69" },
+  "ice-blue": { name: "Ice Blue", hex: "#bed2df" },
+  "mint-green": { name: "Mint Green", hex: "#609477" },
+  "azure-blue": { name: "Azure Blue", hex: "#0078c5" },
+    "silver-grey": { name: "Silver Grey", hex: "#a8b2ba" },
+  "chocolate-brown": { name: "Chocolate Brown", hex: "#654d47" },
+
 };
 
 function colour(key, image) {
@@ -151,6 +167,67 @@ const seeds = [
     featured: false,
     isNew: true,
   },
+
+  {
+    code: "BC-TP-216",
+    slug: "peanut-roma-track-pant",
+    name: "Peanut Roma Premium Track Pant",
+    category: "track-pants",
+    styleType: "Straight Fit Open-Leg Track Pant",
+    fabric: "Peanut Roma Fabric",
+    gsm: 280,
+    description:
+      "Premium 280 GSM Peanut Roma track pants featuring a distinctive textured knit with a structured drape and relaxed straight-leg fit. Designed with an elastic waistband, contrasting white tassel drawcords, functional side pockets and stylish football club-inspired badges. The open-leg silhouette delivers a modern streetwear look, ideal for everyday casual wear, travel and relaxed outings.",
+    highlights: [
+      "Premium Peanut Roma Fabric",
+      "280 GSM Structured Textured Knit",
+      "Relaxed Straight-Leg Fit",
+      "Plain Open-Leg Design",
+      "Elastic Waistband with Adjustable Drawcord",
+      "Contrasting White Tassel Drawcords",
+      "Functional Side Pockets",
+      "Football Club-Inspired Badge Design",
+      "Modern Casual & Streetwear Styling",
+      "Available in 5 Premium Colours",
+      "Available in Sizes M to XL",
+    ],
+    colours: [
+      colour(
+        "petrol-blue",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798210457/WhatsApp_Image_2026-12-07_at_2.06.21_PM_3.jpg",
+      ),
+      colour(
+        "coffee-brown",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798210456/WhatsApp_Image_2026-12-07_at_2.06.21_PM_2.jpg",
+      ),
+      colour(
+        "sage-green",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798210441/WhatsApp_Image_2026-12-07_at_2.06.21_PM_1.jpg",
+      ),
+      colour(
+        "beige",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798210472/WhatsApp_Image_2026-12-25_at_8.23.53_PM.jpg",
+      ),
+      colour(
+        "sky-blue",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798210441/WhatsApp_Image_2026-12-07_at_2.06.20_PM.jpg",
+      ),
+    ],
+    sizes: ["M", "L", "XL"],
+    moq: 15,
+    gallery: [
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798210657/WhatsApp_Image_2026-12-07_at_2.06.21_PM.jpg",
+      // "/images/p-peanut-roma-waistband.png",
+      // "/images/p-peanut-roma-texture.png",
+      // "/images/p-peanut-roma-pocket.png",
+      // "/images/p-peanut-roma-badge.png",
+      // "/images/p-peanut-roma-all-colours.png",
+    ],
+    availability: "in-stock",
+    featured: false,
+    isNew: true,
+  },
+
   {
     code: "BC-TP-201",
     slug: "KingRoma-lycra-track-pant",
@@ -178,6 +255,55 @@ const seeds = [
     featured: true,
     isNew: false,
   },
+
+{
+  code: "BC-TP-217",
+  slug: "cotton-matty-cargo-track-pant",
+  name: "Cotton Matty Lycra Cargo Track Pant",
+  category: "track-pants",
+  styleType: "Cargo Track Pant",
+  fabric: "Cotton Matty Lycra",
+  gsm: 230, // Confirm exact GSM
+  description:
+    "Premium Cotton Matty Lycra cargo track pants crafted from a breathable, textured pique knit that combines natural cotton comfort with flexible Lycra stretch. Designed with a structured straight-leg fit, dual cargo pockets, a signature emblem badge on the right cargo pocket and a comfortable elastic waistband with an adjustable drawcord. The plain open-leg finish offers a modern, relaxed silhouette ideal for everyday casual wear, travel and streetwear.",
+  highlights: [
+    "Premium Cotton Matty Lycra Fabric",
+    "Breathable Cross-Tuck Pique Knit",
+    "Soft & Textured Cotton Finish",
+    "Flexible Lycra Stretch",
+    "Natural Moisture Absorption",
+    "Structured Fit & Comfortable Drape",
+    "Dual Flap Cargo Pockets",
+    "Signature Emblem on Right Cargo Pocket",
+    "Plain Left Cargo Pocket",
+    "Functional Side Pockets",
+    "Elastic Waistband with Adjustable Drawcord",
+    "Straight Fit with Plain Open Leg",
+    "Available in 5 Premium Colours",
+    "Available in Sizes L to 2XL",
+  ],
+  colours: [
+    colour("light-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798290895/Lookbook-Stone-Grey.png"),
+    colour("forest-green", "https://res.cloudinary.com/lnt5chca/image/upload/v1798290895/Lookbook-Forest-Green.png"),
+    colour("dark-slate", "https://res.cloudinary.com/lnt5chca/image/upload/v1798290897/Lookbook-Slate-Grey.png"),
+    colour("midnight-navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798290895/Lookbook-Navy-Blue.png"),
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798290894/Lookbook-Black.png"),
+  ],
+  sizes: ["L", "XL", "2XL"],
+  moq: 15, // Confirm MOQ
+  gallery: [
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798290897/Lookbook-Slate-Grey.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798290911/Stone-Grey_Cotton_Cargo_Track_Pants.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798291525/Stone_Grey_Cargo_Pocket_with_Club_Badge.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798291534/Stone_Grey_Waistband_with_Braided_Drawcord.png",
+    // "/images/p-cotton-matty-leg-open.png",
+    // "/images/p-cotton-matty-all-colours.png",
+  ],
+  availability: "in-stock",
+  featured: true,
+  isNew: true,
+},
+
   {
     code: "BC-TP-205",
     slug: "core-fleece-jogger",
@@ -290,9 +416,8 @@ const seeds = [
     moq: 24,
     gallery: [
       "https://res.cloudinary.com/lnt5chca/image/upload/v1796980375/Casual_Olive_Shorts_Studio_Portrait-6.png",
-        "https://res.cloudinary.com/lnt5chca/image/upload/v1796980650/Royal_Blue_Athletic_Shorts_Studio_Portrait.png",
-         "https://res.cloudinary.com/lnt5chca/image/upload/v1796980377/Clean_Athleticwear_Studio_Portrait-5.png",
-         
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796980650/Royal_Blue_Athletic_Shorts_Studio_Portrait.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796980377/Clean_Athleticwear_Studio_Portrait-5.png",
     ],
     availability: "in-stock",
     featured: true,
@@ -324,12 +449,30 @@ const seeds = [
     ],
 
     colours: [
-      colour("copper-brown", "https://res.cloudinary.com/lnt5chca/image/upload/v1796983934/Graffiti_Goal_Football_Shorts-1.png"),
-      colour("slate-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1796983931/Goalkeeper_Graphic_Soccer_Shorts-2.png"),
-      colour("dusty-pink", "https://res.cloudinary.com/lnt5chca/image/upload/v1796983932/GOAL_Graffiti_Football_Shorts-3.png"),
-      colour("green", "https://res.cloudinary.com/lnt5chca/image/upload/v1796983931/Goal-Print_Soccer_Shorts-4.png"),
-      colour("ocean-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1796983938/Graffiti_Goal_Football_Shorts_Flat_Lay-5.png"),
-      colour("mustard-gold", "https://res.cloudinary.com/lnt5chca/image/upload/v1796983931/Bold_Goal_Soccer_Shorts-6.png"),
+      colour(
+        "copper-brown",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796983934/Graffiti_Goal_Football_Shorts-1.png",
+      ),
+      colour(
+        "slate-grey",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796983931/Goalkeeper_Graphic_Soccer_Shorts-2.png",
+      ),
+      colour(
+        "dusty-pink",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796983932/GOAL_Graffiti_Football_Shorts-3.png",
+      ),
+      colour(
+        "green",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796983931/Goal-Print_Soccer_Shorts-4.png",
+      ),
+      colour(
+        "ocean-blue",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796983938/Graffiti_Goal_Football_Shorts_Flat_Lay-5.png",
+      ),
+      colour(
+        "mustard-gold",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796983931/Bold_Goal_Soccer_Shorts-6.png",
+      ),
     ],
 
     sizes: ["M", "L", "XL", "2XL"],
@@ -347,49 +490,236 @@ const seeds = [
     isNew: false,
   },
 
+  {
+    code: "BC-SH-406",
+    slug: "popcorn-short",
+    name: "Popcorn Premium Shorts",
+    category: "shorts",
+    styleType: "Solid Plain Textured Shorts",
+    fabric: "Popcorn 4-Way Stretch Polyester-Spandex",
+    gsm: 220,
+    description:
+      "Premium Popcorn fabric shorts featuring a distinctive textured knit with 4-way stretch for enhanced flexibility and everyday comfort. Crafted from a 220 GSM polyester-spandex blend for a structured fit and excellent shape recovery. Designed with an adjustable drawstring waistband, one secure zippered pocket and one easy-access open pocket. Ideal for sportswear, gym sessions, travel and everyday casual wear.",
+    highlights: [
+      "Premium Popcorn Textured Fabric",
+      "220 GSM Structured Knit",
+      "4-Way Stretch Technology",
+      "Polyester-Spandex Blend",
+      "Enhanced Flexibility & Shape Recovery",
+      "Elastic Waistband with Adjustable Drawstring",
+      "One Secure Zippered Side Pocket",
+      "One Easy-Access Open Side Pocket",
+      "Solid Plain Straight-Leg Design",
+      "Available in 6 Premium Colours",
+      "Available in Sizes L to 3XL",
+    ],
+    colours: [
+      colour(
+        "dark-olive",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798189638/Olive_moss_green_textured_athletic_shorts-5.png",
+      ),
+      colour(
+        "navy",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798189634/Washed_Navy_Textured_Athletic_Shorts-6.png",
+      ),
+      colour(
+        "light-grey",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798189633/Pale_pearl_gray_shorts_studio_portrait-10.png",
+      ),
+      colour(
+        "beige",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798189636/Textured_sand_athletic_shorts-7.png",
+      ),
+      colour(
+        "black",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798189643/Charcoal_textured_shorts_studio_portrait-8.png",
+      ),
+      colour(
+        "dark-slate",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1798189638/Textured_Blue_Slate_Shorts_Studio_Portrait-2.png",
+      ),
+    ],
+    sizes: ["L", "XL", "2XL", "3XL"],
+    moq: 30,
+    gallery: [
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798189643/Pale_Pearl_Grey_Textured_Shorts_Flat_Lay-9.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798189637/Moss_green_textured_shorts-3.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798189642/Slate_Grey_Textured_Shorts.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798189636/Washed_navy_textured_shorts_with_BC_emblem-4.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798189631/Charcoal_black_textured_shorts_flat_lay-12.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1798189633/Pale_sand_beige_textured_shorts-11.png",
+      // "/images/p-popcorn-all-colours.png",
+    ],
+    availability: "in-stock",
+    featured: true,
+    isNew: true,
+  },
+  {
+    code: "BC-SH-403",
+    slug: "imported-ns-solid-shorts",
+    name: "Premium Imported NS Shorts",
+    category: "shorts",
+    styleType: "Solid Plain Shorts",
+    fabric: "Imported NS Fabric",
+    gsm: 180,
+
+    description:
+      "Experience everyday comfort and modern styling with Brothers Club premium imported NS fabric shorts. Featuring a smooth fabric finish, solid colours, a full elastic waistband and an adjustable black drawstring, these shorts offer a comfortable regular fit. The signature 3D puff-print logo adds a distinctive premium touch. Ideal for casual wear, leisurewear and everyday activities, this collection is designed for wholesale menswear retailers.",
+
+    highlights: [
+      "Premium Imported NS Fabric",
+      "Smooth Fabric Finish",
+      "Solid Plain Colour Design",
+      "Full Elastic Waistband Grip",
+      "Adjustable Black Drawstring",
+      "Signature 3D Puff Print Logo",
+      "Comfortable Regular Fit",
+      "Straight-Leg Opening",
+      "Available in 6 Premium Colours",
+    ],
+
+    colours: [
+      colour(
+        "charcoal-grey",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796985790/Minimalist_Athleticwear_Studio.png",
+      ),
+      colour(
+        "light-grey",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796985787/Minimalist_Athletic_Fashion_Portrait-2.png",
+      ),
+      colour(
+        "olive",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796985789/Minimal_Athleisure_Studio_Portrait-3.png",
+      ),
+      colour(
+        "black",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796985784/Athletic_Man_in_White_Tee_and_Shorts-4.png",
+      ),
+      colour(
+        "camel-brown",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796985784/Casual_Portrait_in_Tan_Shorts-5.png",
+      ),
+      colour(
+        "navy",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796985783/Athletic_Man_in_Casual_Athleisure_Outfit-6.png",
+      ),
+    ],
+
+    sizes: ["L", "XL", "2XL", "3XL"],
+    moq: 34,
+
+    gallery: [
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796985786/Minimalist_Athletic_Fashion_Portrait-1.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796985788/Minimalist_Athletic_Fashion_Portrait-4.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796985791/Minimalist_Athleticwear_Studio-1.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796985792/Minimalist_Athleticwear_Studio-2.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796985793/Minimalist_Athleticwear_Studio-3.png",
+    ],
+
+    availability: "in-stock",
+    featured: false,
+    isNew: true,
+  },
 
   {
-  code: "BC-SH-403",
-  slug: "imported-ns-solid-shorts",
-  name: "Premium Imported NS Shorts",
+    code: "BC-SH-404",
+    slug: "ottoman-short",
+    name: "Ottoman Premium Shorts",
+    category: "shorts",
+    styleType: "Solid Plain Textured Shorts",
+    fabric: "Ottoman Fabric",
+    gsm: 220,
+    description:
+      "Premium Ottoman fabric shorts featuring subtle raised horizontal ribs that add visual depth and a modern, upscale finish. Designed with a comfortable elastic waistband, practical side pockets, straight-leg styling and the signature Brothers Club 3D buff print logo. Ideal for everyday casual wear, leisure and relaxed styling.",
+    highlights: [
+      "Premium Ottoman Fabric",
+      "Subtle Raised Horizontal Rib Texture",
+      "Comfortable Elastic Waistband",
+      "Functional Side Pockets",
+      "Signature 3D Buff Print Logo",
+      "Solid Plain Straight-Leg Design",
+      "Available in 4 Premium Colours",
+      "Extended Sizes M to 5XL",
+    ],
+    colours: [
+      colour(
+        "light-grey",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796987233/Light_Grey_Athletic_Shorts_Flat_Lay.png",
+      ),
+      colour(
+        "black",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796987219/Black_Brothers_Club_Athletic_Shorts.png",
+      ),
+      colour(
+        "navy",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796987220/ChatGPT_Image_Dec_11_2026_04_30_40_PM.png",
+      ),
+      colour(
+        "slate-grey",
+        "https://res.cloudinary.com/lnt5chca/image/upload/v1796987220/Slate_Grey_Brothers_Club_Shorts.png",
+      ),
+    ],
+    sizes: ["M", "L", "XL", "2XL", "3XL", "4XL", "5XL"],
+    moq: 20,
+    gallery: [
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796987370/Black_Ribbed_Athletic_Shorts_Showcase.png",
+      "https://res.cloudinary.com/lnt5chca/image/upload/v1796987220/ChatGPT_Image_Dec_11_2026_04_30_40_PM.png",
+      // "/images/p-ottoman-waistband.png",
+      // "/images/p-ottoman-texture.png",
+      // "/images/p-ottoman-buff-logo.png",
+    ],
+    availability: "in-stock",
+    featured: true,
+    isNew: false,
+  },
+
+
+{
+  code: "BC-SH-407",
+  slug: "2-way-lycra-shorts",
+  name: "Premium 2-Way Lycra Shorts",
   category: "shorts",
   styleType: "Solid Plain Shorts",
-  fabric: "Imported NS Fabric",
-  gsm: 180,
+  fabric: "2-Way Stretch Lycra Hosiery",
+  gsm: 160,
 
   description:
-    "Experience everyday comfort and modern styling with Brothers Club premium imported NS fabric shorts. Featuring a smooth fabric finish, solid colours, a full elastic waistband and an adjustable black drawstring, these shorts offer a comfortable regular fit. The signature 3D puff-print logo adds a distinctive premium touch. Ideal for casual wear, leisurewear and everyday activities, this collection is designed for wholesale menswear retailers.",
+    "Premium 160 GSM 2-Way Lycra shorts crafted from lightweight stretch hosiery fabric for everyday comfort and flexibility. The horizontal stretch allows natural movement while maintaining a structured drape and reliable shape recovery. Featuring a smooth fabric finish, full elastic waistband, adjustable inner drawcord and relaxed straight-leg opening. Ideal for daily wear, gym sessions, walking, sports and leisure activities.",
 
   highlights: [
-    "Premium Imported NS Fabric",
-    "Smooth Fabric Finish",
-    "Solid Plain Colour Design",
+    "Premium 2-Way Stretch Lycra Fabric",
+    "Lightweight 160 GSM Construction",
+    "Horizontal Stretch for Easy Movement",
+    "Soft & Smooth Fabric Finish",
+    "Breathable Knit Construction",
+    "Enhanced Shape Retention & Recovery",
     "Full Elastic Waistband Grip",
-    "Adjustable Black Drawstring",
-    "Signature 3D Puff Print Logo",
+    "Adjustable Inner Drawcord",
     "Comfortable Regular Fit",
-    "Straight-Leg Opening",
-    "Available in 6 Premium Colours",
+    "Plain Straight-Leg Opening",
+    "Solid Plain Colour Design",
+    "Available in 5 Premium Colours",
+    "Available in Sizes L to 3XL",
   ],
 
   colours: [
-    colour("charcoal-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1796985790/Minimalist_Athleticwear_Studio.png"),
-    colour("light-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1796985787/Minimalist_Athletic_Fashion_Portrait-2.png"),
-    colour("olive", "https://res.cloudinary.com/lnt5chca/image/upload/v1796985789/Minimal_Athleisure_Studio_Portrait-3.png"),
-    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1796985784/Athletic_Man_in_White_Tee_and_Shorts-4.png"),
-    colour("camel-brown", "https://res.cloudinary.com/lnt5chca/image/upload/v1796985784/Casual_Portrait_in_Tan_Shorts-5.png"),
-    colour("navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1796985783/Athletic_Man_in_Casual_Athleisure_Outfit-6.png"),
+    colour("silver-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798288312/BClub-Shorts-Silver.png"),
+    colour("chocolate-brown", "https://res.cloudinary.com/lnt5chca/image/upload/v1798288312/BClub-Shorts-Chocolate.png"),
+    colour("charcoal-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798288313/BClub-Shorts-Charcoal.png"),
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798288313/BClub-Shorts-Black.png"),
+    colour("navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798288313/BClub-Shorts-Navy.png"),
   ],
 
-  sizes: ["L", "XL", "2XL", "3XL"],
-  moq: 34,
+  sizes: [ "L", "XL", "2XL", "3XL"],
+  moq: 24,
 
   gallery: [
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796985786/Minimalist_Athletic_Fashion_Portrait-1.png",
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796985788/Minimalist_Athletic_Fashion_Portrait-4.png",
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796985791/Minimalist_Athleticwear_Studio-1.png",
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796985792/Minimalist_Athleticwear_Studio-2.png",
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796985793/Minimalist_Athleticwear_Studio-3.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798285860/Silver-grey_shorts_with_white_logo.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798285861/Silver_Gray_Shorts_Waistband_Detail.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798285861/Black_B_CLUB_Shorts_on_Cream_Background-3.png",
+    // "/images/p-2way-texture.png",
+    // "/images/p-2way-logo.png",
+    // "/images/p-2way-all-colours.png",
   ],
 
   availability: "in-stock",
@@ -397,45 +727,11 @@ const seeds = [
   isNew: true,
 },
 
-{
-  code: "BC-SH-404",
-  slug: "ottoman-short",
-  name: "Ottoman Premium Shorts",
-  category: "shorts",
-  styleType: "Solid Plain Textured Shorts",
-  fabric: "Ottoman Fabric",
-  gsm: 220,
-  description:
-    "Premium Ottoman fabric shorts featuring subtle raised horizontal ribs that add visual depth and a modern, upscale finish. Designed with a comfortable elastic waistband, practical side pockets, straight-leg styling and the signature Brothers Club 3D buff print logo. Ideal for everyday casual wear, leisure and relaxed styling.",
-  highlights: [
-    "Premium Ottoman Fabric",
-    "Subtle Raised Horizontal Rib Texture",
-    "Comfortable Elastic Waistband",
-    "Functional Side Pockets",
-    "Signature 3D Buff Print Logo",
-    "Solid Plain Straight-Leg Design",
-    "Available in 4 Premium Colours",
-    "Extended Sizes M to 5XL",
-  ],
-  colours: [
-    colour("light-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1796987233/Light_Grey_Athletic_Shorts_Flat_Lay.png"),
-    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1796987219/Black_Brothers_Club_Athletic_Shorts.png"),
-    colour("navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1796987220/ChatGPT_Image_Dec_11_2026_04_30_40_PM.png"),
-    colour("slate-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1796987220/Slate_Grey_Brothers_Club_Shorts.png"),
-  ],
-  sizes: ["M", "L", "XL", "2XL", "3XL", "4XL", "5XL"],
-  moq: 20,
-  gallery: [
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796987370/Black_Ribbed_Athletic_Shorts_Showcase.png",
-    "https://res.cloudinary.com/lnt5chca/image/upload/v1796987220/ChatGPT_Image_Dec_11_2026_04_30_40_PM.png",
-    // "/images/p-ottoman-waistband.png",
-    // "/images/p-ottoman-texture.png",
-    // "/images/p-ottoman-buff-logo.png",
-  ],
-  availability: "in-stock",
-  featured: true,
-  isNew: false,
-},
+
+
+
+
+
 
 
 
@@ -468,6 +764,116 @@ const seeds = [
     featured: true,
     isNew: false,
   },
+
+{
+  code: "BC-TS-511",
+  slug: "mars-slim-fit-polo-tshirt",
+  name: "Mars Premium Slim Fit Polo T-Shirt",
+  category: "t-shirts",
+  styleType: "Slim Fit Polo T-Shirt",
+  fabric: "Mars Fabric",
+  gsm: 200,
+  description:
+    "Premium 200 GSM Mars fabric polo T-shirt featuring a structured knit with a smooth finish and a modern slim-fit silhouette. Designed with a classic polo collar, two-button placket, neatly finished sleeve cuffs and the signature Brothers Club chest logo. The lightweight feel and natural knit flexibility make it ideal for everyday casual wear, office styling, uniforms and smart casual occasions.",
+  highlights: [
+    "Premium Mars Fabric",
+    "200 GSM Structured Knit",
+    "Modern Slim Fit",
+    "Smooth & Refined Fabric Finish",
+    "Natural Knit Flexibility",
+    "Classic Polo Collar",
+    "Two-Button Placket",
+    "Short Sleeves with Matching Cuffs",
+    "Signature Brothers Club Chest Logo",
+    "Solid Plain Colour Design",
+    "Ideal for Casual & Smart Casual Wear",
+    "Available in 9 Premium Colours",
+    "Available in Sizes L to 2XL",
+  ],
+  colours: [
+    colour("cream-beige", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292122/Beige_polo_studio_catalogue_portrait.png"),
+    colour("midnight-navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292122/Midnight_navy_shirt_with_white_emblem.png"),
+    colour("deep-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292153/Mars-Deep-Blue.png"),
+    colour("ice-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292153/Mars-Ice-Blue.png"),
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292151/Mars-Black.png"),
+    colour("mint-green", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292125/Sage_green_polo_studio_portrait.png"),
+    colour("dark-slate", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292150/Mars-Charcoal.png"),
+    colour("azure-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292150/Mars-Bright-Blue.png"),
+    colour("dusty-pink", "https://res.cloudinary.com/lnt5chca/image/upload/v1798292150/Mars-Dusty-Mauve.png"),
+  ],
+  sizes: ["L", "XL", "2XL"],
+  moq: 27,
+  gallery: [
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798292155/Mars-Beige.png",
+   "https://res.cloudinary.com/lnt5chca/image/upload/v1798292122/Midnight_navy_shirt_with_white_emblem.png",
+    "https://res.cloudinary.com/lnt5chca/image/upload/v1798294063/Beige_ribbed_cuff_on_navy_knit.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798294062/Pale_Sand_Rib-Knit_Collar_Detail.png",
+    // "/images/p-mars-sleeve.png",
+    // "/images/p-mars-chest-logo.png",
+    // "/images/p-mars-all-colours.png",
+  ],
+  availability: "in-stock",
+  featured: true,
+  isNew: true,
+},
+
+
+{
+  code: "BC-TS-512",
+  slug: "mars-slim-fit-pocket-polo-tshirt",
+  name: "Mars Premium Slim Fit Polo T-Shirt With Pocket",
+  category: "t-shirts",
+  styleType: "Slim Fit Pocket Polo T-Shirt",
+  fabric: "Mars Fabric",
+  gsm: 200,
+  description:
+    "Premium 200 GSM Mars fabric polo T-shirt featuring a structured knit, smooth finish and modern slim-fit silhouette. Designed with a classic polo collar, two-button placket, matching sleeve cuffs and a functional left chest pocket with the signature Brothers Club logo. The convenient chest pocket provides easy access to everyday essentials, while the clean design and natural knit flexibility make it ideal for office wear, uniforms, casual outings and everyday styling.",
+  highlights: [
+    "Premium Mars Fabric",
+    "200 GSM Structured Knit",
+    "Modern Slim Fit",
+    "Smooth & Refined Fabric Finish",
+    "Natural Knit Flexibility",
+    "Classic Polo Collar",
+    "Two-Button Placket",
+    "Functional Left Chest Pocket",
+    "Convenient Mobile Phone Pocket",
+    "Signature Brothers Club Pocket Logo",
+    "Half Sleeves with Matching Cuffs",
+    "Solid Plain Colour Design",
+    "Ideal for Office & Casual Wear",
+    "Available in 9 Premium Colours",
+    "Available in Sizes L to 2XL",
+  ],
+  colours: [
+    colour("cream-beige", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293769/Mars-Pocket-Beige.png"),
+    colour("midnight-navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293768/Mars-Pocket-Midnight-Navy.png"),
+    colour("deep-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293766/Mars-Pocket-Deep-Blue.png"),
+    colour("ice-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293767/Mars-Pocket-Ice-Blue.png"),
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293765/Mars-Pocket-Black.png"),
+    colour("mint-green", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293765/Mars-Pocket-Sage-Green.png"),
+    colour("dark-slate", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293766/Mars-Pocket-Charcoal.png"),
+    colour("azure-blue", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293765/Mars-Pocket-Bright-Blue.png"),
+    colour("dusty-pink", "https://res.cloudinary.com/lnt5chca/image/upload/v1798293763/Mars-Pocket-Dusty-Mauve.png"),
+  ],
+  sizes: ["L", "XL", "2XL"],
+  moq: 27,
+  gallery: [
+    // "/images/p-mars-pocket-back.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798294063/Beige_piqu%C3%A9_pocket_with_matte_black_phone.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798294063/Beige_ribbed_cuff_on_navy_knit.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798294062/Pale_Sand_Rib-Knit_Collar_Detail.png",
+    // "/images/p-mars-pocket-sleeve-cuff.png",
+    // "/images/p-mars-pocket-phone.png",
+    // "/images/p-mars-pocket-logo.png",
+    // "/images/p-mars-pocket-all-colours.png",
+  ],
+  availability: "in-stock",
+  featured: true,
+  isNew: true,
+},
+
+
   {
     code: "BC-TS-510",
     slug: "classic-pique-polo",
