@@ -32,6 +32,13 @@ const C = {
   "azure-blue": { name: "Azure Blue", hex: "#0078c5" },
     "silver-grey": { name: "Silver Grey", hex: "#a8b2ba" },
   "chocolate-brown": { name: "Chocolate Brown", hex: "#654d47" },
+    "dark-olive": { name: "Dark Olive", hex: "#303833" },
+  black: { name: "Black", hex: "#1c1c1c" },
+  navy: { name: "Navy", hex: "#1f2a44" },
+  "light-grey": { name: "Light Grey", hex: "#c2c2c2" },
+  "dark-slate": { name: "Dark Slate", hex: "#293344" },
+  "midnight-navy": { name: "Midnight Navy", hex: "#0d2038" },
+    "army-green": { name: "Army Green", hex: "#586353" },
 
 };
 
@@ -140,33 +147,56 @@ const seeds = [
     featured: true,
     isNew: false,
   },
-  {
-    code: "BC-TP-215",
-    slug: "ottoman-cargo-track-pant",
-    name: "Ottoman Cargo Track Pant",
-    category: "track-pants", // formal | track-pants | shorts | t-shirts
-    styleType: "Track Pant",
-    fabric: "Ottoman Fabric",
-    gsm: 240,
-    description:
-      "Plain open-leg ottoman cargo track pant built for everyday wholesale retail.",
-    highlights: [
-      "Plain open leg",
-      "Cargo side pockets",
-      "Durable ottoman weave",
-      "Elastic waist with drawcord",
-    ],
-    colours: [
-      colour("black", "/images/p-ottoman-black.png"),
-      colour("navy", "/images/p-ottoman-navy.png"),
-    ],
-    sizes: ["L", "XL", "2XL", "3XL"],
-    moq: 20,
-    gallery: [],
-    availability: "in-stock", // in-stock | low-stock | made-to-order | out-of-stock
-    featured: false,
-    isNew: true,
-  },
+{
+  code: "BC-TP-215",
+  slug: "ottoman-cargo-track-pant",
+  name: "Ottoman Cargo Track Pant",
+  category: "track-pants",
+  styleType: "Cargo Track Pant",
+  fabric: "Ottoman Fabric",
+  gsm: 240,
+
+  description:
+    "Premium 240 GSM Ottoman cargo track pants featuring a distinctive raised horizontal rib texture with a structured and refined finish. Designed with functional cargo side pockets, a comfortable elastic waistband and an adjustable black drawcord. The plain open-leg design provides a relaxed silhouette and comfortable movement. Ideal for everyday casual wear, travel, outdoor activities and contemporary streetwear.",
+
+  highlights: [
+    "Premium Ottoman Fabric",
+    "240 GSM Textured Knit",
+    "Distinctive Horizontal Rib Texture",
+    "Structured Fabric Finish",
+    "Functional Cargo Side Pockets",
+    "Comfortable Elastic Waistband",
+    "Adjustable Black Drawcord",
+    "Plain Open-Leg Finish",
+    "Solid Plain Colour Design",
+    "Ideal for Casual & Streetwear",
+    "Available in 4 Premium Colours",
+    "Available in Sizes L to 3XL",
+  ],
+
+  colours: [
+    colour("navy", "/images/p-ottoman-navy.png"),
+    colour("light-grey", "/images/p-ottoman-light-grey.png"),
+    colour("royal-blue", "/images/p-ottoman-royal-blue.png"),
+    colour("black", "/images/p-ottoman-black.png"),
+  ],
+
+  sizes: ["L", "XL", "2XL", "3XL"],
+  moq: 20,
+
+  gallery: [
+    // "/images/p-ottoman-cargo-back.png",
+    // "/images/p-ottoman-cargo-waistband.png",
+    // "/images/p-ottoman-cargo-texture.png",
+    // "/images/p-ottoman-cargo-pocket.png",
+    // "/images/p-ottoman-cargo-leg-open.png",
+    // "/images/p-ottoman-cargo-all-colours.png",
+  ],
+
+  availability: "in-stock",
+  featured: false,
+  isNew: true,
+},
 
   {
     code: "BC-TP-216",
@@ -255,6 +285,172 @@ const seeds = [
     featured: true,
     isNew: false,
   },
+
+{
+  code: "BC-TP-220",
+  slug: "ns-jogger-track-pant",
+  name: "NS Premium Jogger Track Pant",
+  category: "track-pants",
+  styleType: "Jogger Track Pant",
+  fabric: "NS Stretch Fabric",
+  gsm: 180,
+
+  description:
+    "Premium 180 GSM NS fabric jogger track pants designed for sports, fitness and everyday activewear. Crafted from lightweight, smooth stretch fabric that provides flexibility and comfortable movement. Featuring a modern tapered fit, elastic ankle cuffs, an adjustable black drawcord waistband and functional side pockets. The signature Brothers Club logo and clean stitching complete the sporty look. Ideal for gym workouts, running, walking, outdoor activities and casual styling.",
+
+  highlights: [
+    "Premium NS Stretch Fabric",
+    "Lightweight 180 GSM Construction",
+    "Smooth & Soft Fabric Finish",
+    "Flexible Stretch for Active Movement",
+    "Modern Tapered Jogger Fit",
+    "Elastic Ankle Cuff Finish",
+    "Full Elastic Waistband Grip",
+    "Adjustable Black Drawcord",
+    "Functional Side Pockets",
+    "Signature Brothers Club Logo",
+    "Neat Stitching & Clean Finishing",
+    "Solid Plain Colour Design",
+    "Ideal for Gym, Running & Sportswear",
+    "Available in 4 Premium Colours",
+    "Available in Sizes L to 2XL",
+  ],
+
+  colours: [
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798470361/29.png"),
+    colour("navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798470360/28.png"),
+    colour("silver-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798470359/27.png"),
+    colour("dark-slate", "https://res.cloudinary.com/lnt5chca/image/upload/v1798470360/26.png"),
+  ],
+
+  sizes: ["L", "XL", "2XL"],
+  moq: 15,
+
+  gallery: [
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798470358/23.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798470358/25.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798470358/24.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798470358/22.png",
+    // "/images/p-ns-jogger-ankle-cuff.png",
+    // "/images/p-ns-jogger-all-colours.png",
+  ],
+
+  availability: "in-stock",
+  featured: true,
+  isNew: true,
+},
+
+{
+  code: "BC-TP-219",
+  slug: "ns-plain-track-pant",
+  name: "NS Premium Plain Track Pant",
+  category: "track-pants",
+  styleType: "Plain Open-Leg Track Pant",
+  fabric: "NS Stretch Fabric",
+  gsm: 180,
+
+  description:
+    "Premium 180 GSM NS fabric track pants designed for active lifestyles, sports and everyday comfort. Crafted from lightweight, smooth stretch fabric that provides flexibility and freedom of movement during physical activities. Featuring a comfortable elastic waistband, one secure zippered side pocket, clean stitching and a plain open-leg finish. The signature Brothers Club 3D puff-print logo adds a distinctive athletic touch. Ideal for gym workouts, running, walking, outdoor sports and casual wear.",
+
+  highlights: [
+    "Premium NS Stretch Fabric",
+    "Lightweight 180 GSM Construction",
+    "Smooth & Soft Fabric Finish",
+    "Flexible Stretch for Easy Movement",
+    "Comfortable Elastic Waistband",
+    "Two Secure Zippered Side Pocket",
+    "Signature 3D Puff Print Logo",
+    "Neat Stitching & Clean Finishing",
+    "Solid Plain Colour Design",
+    "Normal Open-Leg Finish",
+    "Ideal for Gym & Sports Activities",
+    "Suitable for Everyday Activewear",
+    "Available in 6 Premium Colours",
+    "Available in Sizes M to 2XL",
+  ],
+
+  colours: [
+    colour("navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798467116/NS-Open-Hem-Model-Navy-Blue.png"),
+    colour("slate-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798467115/BClub-NS-Open-Hem-Slate-Blue.png"),
+    colour("silver-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798467115/BClub-NS-Open-Hem-Light-Grey.png"),
+    colour("beige", "https://res.cloudinary.com/lnt5chca/image/upload/v1798467118/NS-Open-Hem-Model-Beige.png"),
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798467117/NS-Open-Hem-Model-Black.png"),
+    colour("army-green", "https://res.cloudinary.com/lnt5chca/image/upload/v1798467121/NS-Open-Hem-Model-Olive-Green.png"),
+  ],
+
+  sizes: ["M", "L", "XL", "2XL"],
+  moq: 24, // Confirm minimum order quantity
+
+  gallery: [
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798467115/BClub-NS-Open-Hem-Beige.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798467116/BClub-NS-Open-Hem-Black.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798467119/BClub-NS-Open-Hem-Olive-Green.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798467115/BClub-NS-Open-Hem-Light-Grey.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798467115/BClub-NS-Open-Hem-Slate-Blue.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798467115/BClub-NS-Open-Hem-Navy-Blue.png",
+    // "/images/p-ns-track-all-colours.png",
+  ],
+
+  availability: "in-stock",
+  featured: true,
+  isNew: true,
+},
+
+{
+  code: "BC-TP-218",
+  slug: "popcorn-track-pant",
+  name: "Popcorn Premium Track Pant",
+  category: "track-pants",
+  styleType: "Plain Open-Leg Track Pant",
+  fabric: "Popcorn Hosiery Fabric",
+  gsm: 220,
+
+  description:
+    "Premium 220 GSM Popcorn fabric track pants featuring a distinctive raised knit texture with a refined matte finish. The stretchable hosiery construction provides everyday flexibility and a comfortable, structured drape. Designed with a full elastic waistband, adjustable black drawcord, one secure zippered side pocket and a plain open-leg finish. The signature Brothers Club logo adds a stylish finishing touch. Ideal for everyday casual wear, walking, travel and leisure activities.",
+
+  highlights: [
+    "Premium Popcorn Hosiery Fabric",
+    "220 GSM Textured Knit",
+    "Distinctive Raised Popcorn Texture",
+    "Premium Matte Fabric Finish",
+    "Flexible Stretch Knit Construction",
+    "Conceals Minor Fabric Creases",
+    "One Secure Zippered Side Pocket",
+    "Full Elastic Waistband Grip",
+    "Adjustable Black Drawcord",
+    "Signature Brothers Club Logo",
+    "Solid Plain Colour Design",
+    "Plain Open-Leg Finish",
+    "Available in 6 Premium Colours",
+    "Extended Sizes L to 5XL",
+  ],
+
+  colours: [
+    colour("dark-olive", "https://res.cloudinary.com/lnt5chca/image/upload/v1798465284/16.png"),
+    colour("black", "https://res.cloudinary.com/lnt5chca/image/upload/v1798465284/17.png"),
+    colour("navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798465286/19.png"),
+    colour("light-grey", "https://res.cloudinary.com/lnt5chca/image/upload/v1798465284/15.png"),
+    colour("dark-slate", "https://res.cloudinary.com/lnt5chca/image/upload/v1798465282/12.png"),
+    colour("midnight-navy", "https://res.cloudinary.com/lnt5chca/image/upload/v1798465284/14.png"),
+  ],
+
+  sizes: ["L", "XL", "2XL", "3XL", "4XL", "5XL"],
+  moq: 36,
+
+  gallery: [
+    "https://res.cloudinary.com/lnt5chca/image/upload/v1798465281/11.png",
+   "https://res.cloudinary.com/lnt5chca/image/upload/v1798465282/10.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798465283/13.png",
+     "https://res.cloudinary.com/lnt5chca/image/upload/v1798465283/20.png",
+    // "https://res.cloudinary.com/lnt5chca/image/upload/v1798465286/18.png",
+    // "/images/p-popcorn-track-leg-open.png",
+    // "/images/p-popcorn-track-all-colours.png",
+  ],
+
+  availability: "in-stock",
+  featured: true,
+  isNew: true,
+},
 
 {
   code: "BC-TP-217",
@@ -726,11 +922,6 @@ const seeds = [
   featured: false,
   isNew: true,
 },
-
-
-
-
-
 
 
 
